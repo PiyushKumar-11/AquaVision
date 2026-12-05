@@ -119,6 +119,19 @@ docs/         Architecture, datasets and results
 - Current dashboard supports still images and webcam snapshots, not continuous video.
 - Future work: detector-aware enhancement, class-balanced training and multi-seed evaluation.
 
+## Personal contributions — Piyush Kumar
+
+As a co-developer, my contributions focused on:
+
+- Research and literature review on underwater image enhancement.
+- Implementation of the custom APGNet-inspired physics-guided CNN.
+- Training and fine-tuning underwater image enhancement models.
+- Dataset preparation and preprocessing.
+- Development of the Gradio dashboard integrating enhancement and detection.
+- Technical documentation and academic project presentation.
+
+The detection training strategy and reported experimental results are collective project achievements.
+
 ## Contributors and attribution
 
 Collaborative academic project by:
